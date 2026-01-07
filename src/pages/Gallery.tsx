@@ -3,7 +3,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { X } from "lucide-react";
 
-import coffeeHeart from "@assets/coffee-heart.jpg";
+
 
 import foodFlat from "@/assets/food-1.jpg";
 import burgerImage from "@/assets/food-burger.jpg";
@@ -33,7 +33,6 @@ const galleryImages = [
   { id: 9, src: ambiance8, alt: "Romantic café interior", category: "ambience" },
   { id: 10, src: ambiance9, alt: "Romantic café interior", category: "ambience" },
 
-  { id: 11, src: coffeeHeart, alt: "Heart latte art", category: "beverages" },
 
   // { id: 12, src: coupleCafe, alt: "Couple enjoying dessert", category: "moments" },
   { id: 13, src: happy2, alt: "Enjoying Life", category: "moments" },
